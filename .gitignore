@@ -1,0 +1,5 @@
+# macOS
+.DS_Store
+
+# Third-party reference materials (papers & replication packages — not part of this package)
+ref/
